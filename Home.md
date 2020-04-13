@@ -9,7 +9,7 @@ Topics: <br>
 {Mqtt Pre Topic}/set/keyboard/grid/{row}/{column} <br>
 {Mqtt Pre Topic}/set/keyboard/zone/{ZoneIndex} <br>
 {Mqtt Pre Topic}/set/keypad/all <br>
-{Mqtt Pre Topic}/set/keypad/key/{Key} <br>
+{Mqtt Pre Topic}/set/keypad/grid/{row}/{column} <br>
 {Mqtt Pre Topic}/set/mouse/all <br>
 {Mqtt Pre Topic}/set/mouse/gridled/{GridLed} <br>
 {Mqtt Pre Topic}/set/mouse/grid/{row}/{column} <br>
