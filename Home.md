@@ -22,8 +22,8 @@ Topics: <br>
 
 ##Receiver<br> 
 ###State<br>
-{Mqtt Pre Topic}/state -> (online / offline)
-###Sesponse<br>
-{Mqtt Pre Topic}/state/... -> #RRGBB (like Set)
+{Mqtt Pre Topic}/state -> (online / offline)<br>
+###Response<br>
+{Mqtt Pre Topic}/state/... -> #RRGBB (like Set)<br>
 ###Errors
 {Mqtt Pre Topic}/ERROR
