@@ -20,10 +20,10 @@ Topics: <br>
 {Mqtt Pre Topic}/set/link/all <br>
 {Mqtt Pre Topic}/set/link/index/{Index} <br>
 
-##Receiver<br> 
-###State<br>
+## Receiver<br> 
+### State<br>
 {Mqtt Pre Topic}/state -> (online / offline)<br>
-###Response<br>
+### Response<br>
 {Mqtt Pre Topic}/state/... -> #RRGBB (like Set)<br>
-###Errors
+### Errors
 {Mqtt Pre Topic}/ERROR
