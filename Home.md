@@ -24,6 +24,6 @@ Topics: <br>
 ### State<br>
 {Mqtt Pre Topic}/state -> (online / offline)<br>
 ### Response<br>
-{Mqtt Pre Topic}/state/... -> #RRGBB (like Set)<br>
+{Mqtt Pre Topic}/state/... -> #RRGBB (like [set](#set))<br>
 ### Errors
 {Mqtt Pre Topic}/ERROR
